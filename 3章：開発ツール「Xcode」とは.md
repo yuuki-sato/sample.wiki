@@ -2,7 +2,6 @@
 ### ＜手順＞
 
 必要メモリ 4.55 GB
-※だいぶかさむので、PCの本体メモリに８GBは必須です。
 
 インストール後、Applicationフォルダへ移動
 ※DOCへ追加しておくとよいでしょう。
@@ -20,5 +19,4 @@ Xcodeアイコンクリック
 
 ***
 ### ＜参考サイト＞
-
-https://liginc.co.jp/233034
+[https://liginc.co.jp/233034](https://liginc.co.jp/233034)
